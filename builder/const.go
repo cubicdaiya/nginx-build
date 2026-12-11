@@ -2,7 +2,7 @@ package builder
 
 // nginx
 const (
-	NginxVersion           = "1.30.8"
+	NginxVersion           = "1.30.9"
 	NginxDownloadURLPrefix = "https://nginx.org/download"
 )
 
