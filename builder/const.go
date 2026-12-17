@@ -8,7 +8,7 @@ const (
 
 // pcre
 const (
-	PcreVersion           = "10.49"
+	PcreVersion           = "10.50"
 	PcreDownloadURLPrefix = "https://github.com/PCRE2Project/pcre2/releases/download"
 )
 
