@@ -38,7 +38,7 @@ const (
 
 // freenginx
 const (
-	FreenginxVersion           = "1.30.3"
+	FreenginxVersion           = "1.30.4"
 	FreenginxDownloadURLPrefix = "https://freenginx.org/download"
 )
 
